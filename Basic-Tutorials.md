@@ -1,6 +1,63 @@
 # Intro
 These tutorials assume you've already installed Kaithem.
 
+## The Chandler Scenes/Cues system
+
+Chandler began as a sound and lighting console but is now much more than that.  Here we will use it to play some music.
+
+Go to the "Editor" tab in the nav bar. Find the settings link and make sure your media folder is included in the list.
+
+Now on the main Chandler Editor page, enter a name in the box and click "new scene".
+
+A "scene" is a container that may have any number of "cues". If you're used to very simple standalone lighting systems, each scene is like it's own separate virtual device.
+
+Now click the scene's title. In the scene editor you'll see a list of cues. Open the "Cue Sound/Media" section and use the media browser
+to find your files.  Click "New" in the file's action to create a new cue that plays this sound.  
+
+You can also click "Set" to add the sound to a manually created cue, or "New(Slide)" to create a cue which plays the file as a slide on a web player rather than through directly connected speakers.
+
+Now, visit the Chandler tab in the top bar.  Click your new scene, and you'll see a list of cues in that scene.  Click your new cue,
+and it will start playing.
+
+Cues have a length, and if the length is not zero, they automatically go to the next cue after that many seconds.
+
+Cues automatically created from a sound are set to "Relative Length", which means the cue length is a number of seconds after the sound ends, not an absolute duration.  They also have the length set to 0.01 to make the cue end immediately after the sound ends.  The Cue Sound/Media section has a checkbox to enable or disable relative length.
+
+They length isn't set to zero, because if the length were zero it would mean the cue should not automatically end.
+
+
+### Crossfade between sounds
+
+Add another sound cue just as you did before.  In the global Scene Settings tab, you'll find a crossfade option. Set it to 5 seconds.  
+Now sounds cues will start fading out 5 seconds before the actual end and there will be a smooth crossfade!
+
+You can also set fading on a per-sound basis. 0 generally means "Use scene default" with most of these settings.
+
+
+
+## Control Stuff with Python Code
+
+Go to the modules page and create a new module.  On the module's page create an event.
+
+On the event page you get three boxes, setup, trigger, and action.  When the event loads, the setup code runs.  It is scoped like as if
+it were code directly in a module.
+
+The system will poll the trigger at a configurable rate.  When it becomes true, or repeatedly while true, the action runs.
+
+The action is a function body, you must use the global keyword to set things declared in the setup.
+
+All events and pages have access to a shared "module" object shared between everything in a module, and the "kaithem" API object
+documented [here](https://github.com/EternityForest/KaithemAutomation/blob/master/kaithem/src/docs/kaithemobj.md)
+
+## Create a web page
+
+Back on the same module UI, create a page.  You will see a page body, where you can place HTML, and also use [Jinja](https://jinja.palletsprojects.com/en/3.1.x/) templates to add dynamic content.
+
+There is also a box for setup code that runs once when the page is set up, and handler code which runs every load.
+In these you can provide variables to be accessed by the page template syntax.
+
+You can select which permissions if any should be required to access the page.
+
 ## Use as a Network Video Recorder
 
 First set up and connect your camera to the network.
