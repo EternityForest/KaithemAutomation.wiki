@@ -33,6 +33,13 @@ Now sounds cues will start fading out 5 seconds before the actual end and there 
 
 You can also set fading on a per-sound basis. 0 generally means "Use scene default" with most of these settings.
 
+### Setting up DMX universes
+
+Entec, Enttec open, and internal tag point control universes are supported. ArtNet is also supported but not currrently
+covered by automated or recent manual tests.
+
+On the DMX universe setup box, you first have to click "Update settings" for your changes to take effect!
+
 
 
 ## Control Stuff with Python Code
