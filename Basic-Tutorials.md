@@ -41,6 +41,9 @@ covered by automated or recent manual tests.
 On the DMX universe setup box, you first have to click "Update settings" for your changes to take effect!
 
 
+### No-Code visual programming
+Proper tutorial coming soon, for now see:
+https://github.com/EternityForest/KaithemAutomation/wiki/The-Chandler-Visual-Programming-Model
 
 ## Control Stuff with Python Code
 
