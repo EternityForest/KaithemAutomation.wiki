@@ -22,3 +22,21 @@ To run inside the isolated virtualenv, deactivate the current virtualenv and run
 
 ## Tests
 The new unit tests initiative uses pytest.  Use the test_run.py file if you want to run them in the debugger.
+
+## Goals, Priorities, Architecture 
+
+
+### Automated Tests
+Right now I think that the biggest weak point of Kaithem is the lack of unit tests.  Ideally any function touched should get a test.
+
+As this is a smaller project, I think higher level integration tests make more sense a lot of the time than low level strict per-function tests, especially as there is not a lot of nontrivial algorithms work here, most stuff just sets up state and calls libraries.
+
+## Style Guide
+
+* Don't Reinvent Wheels
+* Focus on not breaking stuff, but move old code towards modern best practices
+* Keep compatibility. Take every opportunity to use existing formats and allow interoperability with existing tools
+* Files over Databases.  Assume anything a user manually edits is likely something they want to version control.
+* Pay very strong attention to unnecessary disk wear. Every single time you write to disk is a potential SD card corruption incident on cheap Pi cards.
+* Any code that deals with external hardware must auto-reconnect.  Remember this is meant to run for years unattended.
+
