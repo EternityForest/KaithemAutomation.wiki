@@ -26,7 +26,7 @@ The duration can also be randomized, and the next cue can be random as well.  Ev
 
 Cues can have a sound associated, or even a video, image, or HTML slide(Every scene has a player URL that plays the active slide in a web browser, meaning they can be used for digital signage).
 
-
+### Lighting and sound
 Since it is still a full lighting control system, cues can have lighting control values attached(Lighting control interfaces are configured globally) and Photoshop-inspired blend modes between layered scenes.
 
 Every cue has an "alpha" value, which affects it's opacity when blending and the volume of any sounds it might play.
@@ -34,31 +34,31 @@ Every cue has an "alpha" value, which affects it's opacity when blending and the
 Cues can have selectable per-cue sound outputs to make use of multiple soundcards, or the output can be specified on a per-scene basis.
 
 
-These builtin features are enough to cover almost all intended use cases, but for the remaining bit of functionality, cues can have logic.
 
 
 ## Cue Logic
 
-Logic is in the form of ITTT-style rules attached to specific cues.
+The builtin features are enough to cover almost all intended use cases, but for the remaining bit of functionality, cues can have logic.
+
+Logic is in the form of ITTT-style rules attached to specific cues, inspired by DRAKON and Ladder Logic but greatly stripped down.
 
 When a global event happens, all currently active cues respond by firing the actions.  Events can also be sent directly to a specific scene.
-
-Some actions are tests that terminate that rule if the condition fails.
-
-Actions can trigger scenes to go to other cues.  If the action causes a cue to exit, any remaining rules in that cue are cancelled.
-
 "events" can be either named events something else sends, or spreadsheet-inspired =expressions that fire when the expression is true.
+
+Some actions are tests that terminate that rule if the condition fails.  They can set variables, and new actions can be defined in Python code. Actions can also trigger scenes to go to other cues.  If the action causes a cue to exit, any remaining rules in that cue are cancelled.
+
 
 Within expressions, you have access to the value of "Tag Points", which are essentially variables with extra features. Tags live in a global list shared between everything on the Kaithem server, and most features make use of them.
 
+## Scene UI
 
-But scenes are not just state machines with actions, they are also user-visible objects with configurable UI in the runtime mode.
+Scenes are not just state machines with actions, they are also user-visible objects with configurable UI in the runtime mode.
+
+In both the edit and runtime pages, there is a listing of scenes, and each one has a configurable UI box.
+
+Scenes may have tag points set as displays or inputs.  These show in the scene overview as boxes, switches, or meters, and can used similar to inputs and outputs in a spreadsheet.
 
 
-Scenes may have tag points set as displays or inputs.  These show in the scene overview as boxes linked to the tag value.
-
-Scenes may have action buttons that fire an event within that scene.
-
-They can even have a URL that displays in a box in the scene overview.
+Scenes may have action buttons that fire an event within that scene. They can even have a URL that displays in an iframe in the scene overview(Which can be hidden in "compact mode") allowing the scenes overview to effectively serve as a full dashboard.
 
 
