@@ -31,10 +31,25 @@ Right now I think that the biggest weak point of Kaithem is the lack of unit tes
 
 As this is a smaller project, I think higher level integration tests make more sense a lot of the time than low level strict per-function tests, especially as there is not a lot of nontrivial algorithms work here, most stuff just sets up state and calls libraries.
 
+### Chandler
+
+Random notes:
+
+* The Chandler Web UI uses camelCase while the python side uses (mostly..) snake_case, the APIs convert.
+
+The code for Chandler is pretty horrifying in places. Specifically anywhere that the web meets the python side.
+
+The first priority in fixing this is that all these little inconsistently names setter functions the web uses to set properties of cues and scenes must go.
+
+They are being replaced with a setSceneProperty function, and anything that needs setter code on scenes and cues is getting replaced with @properties.
+
+As scenes are not exposed to users in a documented API currently, this can be done slowly over time, due to the amount of manual testing needed.
+
+
 ## Style Guide
 
 * Don't Reinvent Wheels
-* Focus on not breaking stuff, but move old code towards modern best practices
+* Focus on not breaking stuff, but move old code towards modern best practices.
 * Keep compatibility. Take every opportunity to use existing formats and allow interoperability with existing tools
 * Files over Databases.  Assume anything a user manually edits is likely something they want to version control.
 * Pay very strong attention to unnecessary disk wear. Every single time you write to disk is a potential SD card corruption incident on cheap Pi cards.
