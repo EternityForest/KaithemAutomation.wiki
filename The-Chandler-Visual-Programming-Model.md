@@ -48,7 +48,7 @@ When a global event happens, all currently active cues respond by firing the act
 Some actions are tests that terminate that rule if the condition fails.  They can set variables, and new actions can be defined in Python code. Actions can also trigger scenes to go to other cues.  If the action causes a cue to exit, any remaining rules in that cue are cancelled.
 
 
-Within expressions, you have access to the value of "Tag Points", which are essentially variables with extra features. Tags live in a global list shared between everything on the Kaithem server, and most features make use of them.
+Within expressions, you have access to the value of [Tag Points](https://github.com/EternityForest/KaithemAutomation/wiki/Tag-Points), which are essentially variables with extra features. Tags live in a global list shared between everything on the Kaithem server, and most features make use of them.
 
 ## Scene UI
 
