@@ -1,8 +1,22 @@
 # Dev Info
 
 ## VSCode Dev
+
 dev_run.py can be your entry point for debug. If you get weird errors, check your debug launch config and
 make sure it's not overriding the interpreter, because then you would be running outside the virtualenv.
+
+## Debugging
+
+It shouldn't happen, but if things get real messed up, use SIGUSR1 to dump the state of all threads to /dev/shm/
+"killall -s USR1 kaithem" works if you have setproctitle.
+
+### with GDB
+
+If using GDB python, you may need to use "handle SIG32 nostop" to suppress annoying notifications:
+
+gdb python3
+$handle SIG32 nostop
+$run YOUR_KAITHEM_PY_FILE
 
 
 ## Dependencies for devs
@@ -38,6 +52,10 @@ Random notes:
 * The Chandler Web UI uses camelCase while the python side uses (mostly..) snake_case, the APIs convert.
 
 The code for Chandler is pretty horrifying in places. Specifically anywhere that the web meets the python side.
+## Why are alarms configured in tag points separate from device
+
+Alarms are considered local config, whereas device config may be included in a module shared across sites.
+
 
 The first priority in fixing this is that all these little inconsistently names setter functions the web uses to set properties of cues and scenes must go.
 
@@ -54,4 +72,9 @@ As scenes are not exposed to users in a documented API currently, this can be do
 * Files over Databases.  Assume anything a user manually edits is likely something they want to version control.
 * Pay very strong attention to unnecessary disk wear. Every single time you write to disk is a potential SD card corruption incident on cheap Pi cards.
 * Any code that deals with external hardware must auto-reconnect.  Remember this is meant to run for years unattended.
+
+
+## Why are alarms configured in tag points separate from device
+
+Alarms are considered partly local, install specific config, whereas device config may be included in a module shared across sites.
 
