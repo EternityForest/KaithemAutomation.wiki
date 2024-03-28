@@ -63,6 +63,13 @@ They are being replaced with a setSceneProperty function, and anything that need
 
 As scenes are not exposed to users in a documented API currently, this can be done slowly over time, due to the amount of manual testing needed.
 
+## The Widget System
+
+The widgets were originally primarily real widgets like sliders and text boxes.  Now most things use the api_widget which just provides an abstract web socket link using the machinery original developed for widgets.
+
+The browser side(after v0.77) can reconnect automatically if disconnected. To ensure that this works, assign your widget an id manually, so that it preserves it's identity across server reboots.
+
+This is especially important for features like the Chandler slideshow view, where the browser might not be accessible for manual reloading.
 
 ## Style Guide
 
