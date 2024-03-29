@@ -2,6 +2,7 @@
 These tutorials assume you've already installed Kaithem.
 
 ## The Chandler Scenes/Cues system
+[[/images/chandler/scenesoverview.webp|Events]]
 
 Chandler began as a sound and lighting console but is now much more than that.  Here we will use it to play some music.
 
@@ -27,6 +28,7 @@ They length isn't set to zero, because if the length were zero it would mean the
 
 
 ### Crossfade between sounds
+[[/images/chandler/scene_settings.webp|Events]]
 
 Add another sound cue just as you did before.  In the global Scene Settings tab, you'll find a crossfade option. Set it to 5 seconds.  
 Now sounds cues will start fading out 5 seconds before the actual end and there will be a smooth crossfade!
@@ -87,6 +89,8 @@ Just like image editing software, there are alternate blending modes including H
 candle/fire flicker effect.
 
 ### No-Code visual programming
+[[/images/chandler/cuelogic.webp|Events]]
+
 Proper tutorial coming soon, for now see:
 https://github.com/EternityForest/KaithemAutomation/wiki/The-Chandler-Visual-Programming-Model
 
@@ -97,7 +101,7 @@ https://github.com/EternityForest/KaithemAutomation/wiki/The-Chandler-Visual-Pro
 
 Go to the modules page and create a new module.  On the module's page create an event.
 
-[[/images/modules/module_bar.webp|Module Bar]]
+[[/images/modules/modules_bar.webp|Module Bar]]
 
 ### Events
 
