@@ -9,7 +9,7 @@ These tutorials assume you've already installed Kaithem.
 
 Kaithem uses [Barrel.css](https://eternityforest.github.io/barrel.css/),
 making it fairly easy to create new themes.  Several are included,
-including an implementation of the popular (Nord Theme)[https://www.nordtheme.com/]
+including an implementation of the popular [Nord Theme](https://www.nordtheme.com/)
 
 [[/images/theming/nord.webp|Theme Example]]
 
