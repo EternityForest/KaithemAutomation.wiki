@@ -11,6 +11,9 @@ Any "Real" programming was never intended to be possible, and plenty of Python h
 Even things as basic as reusable functions don't exist.  An explicit goal is that the system shouldn't let you make stuff that an average end user(Imagine someone with Excel experience and no trouble setting up a WiFi router) can't learn in minutes.
 
 ## Scenes and Cues
+[[/images/chandler/scenesoverview.webp|scenes overview]]
+[[/images/chandler/cuetable.webp|scenes overview]]
+
 
 The model is essentially a set of very extended finite-state machines that can be edited visually.
 
@@ -44,6 +47,7 @@ Kaithem is meant to run on modern Linux, and PipeWire takes care of giving cards
 
 
 ## Cue Logic
+[[/images/chandler/cuelogic.webp|scenes overview]]
 
 The built-in features are enough to cover almost all intended use cases, but for the remaining bit of functionality, cues can have logic.
 
@@ -70,6 +74,7 @@ Within expressions, you have access to the value of [Tag Points](https://github.
 If you have this cue in your scene, all other cues will inherit any rules in it. Their own rules will also be in effect, in addition to the global inherited rules.
 
 ## Scene UI
+[[/images/chandler/commander.webp|Commander View]
 
 Scenes are not just state machines with actions, they are also user-visible objects with configurable UI in the runtime mode.
 
