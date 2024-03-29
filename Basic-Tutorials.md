@@ -3,6 +3,7 @@ These tutorials assume you've already installed Kaithem.
 
 ## The Chandler Scenes/Cues system
 [[/images/chandler/scenesoverview.webp|Events]]
+[[/images/chandler/commander.webp|Events]]
 
 Chandler began as a sound and lighting console but is now much more than that.  Here we will use it to play some music.
 
@@ -139,7 +140,7 @@ Go to the devices page and create a new device of type "NVRChannel".
 Open the settings section of the device's admin page, and fill in your camera's rtsp URL in the source. Fill in the password as well. Save
 your changes.
 
-[[/images/beholder/nvr_settings.webp|NVRChannel setings]
+[[/images/beholder/nvr_settings.webp|NVRChannel setings]]
 
 If you want to record, turn on "Motion Recording".   If you want to record only on detected objects, enable Object Detection
 and enter the object classes you want to detect in the Object Record section.  Object Record only works if motion recording is enabled.
