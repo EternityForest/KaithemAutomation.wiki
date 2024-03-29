@@ -74,7 +74,7 @@ Within expressions, you have access to the value of [Tag Points](https://github.
 If you have this cue in your scene, all other cues will inherit any rules in it. Their own rules will also be in effect, in addition to the global inherited rules.
 
 ## Scene UI
-[[/images/chandler/commander.webp|Commander View]
+[[/images/chandler/commander.webp|Commander View]]
 
 Scenes are not just state machines with actions, they are also user-visible objects with configurable UI in the runtime mode.
 
