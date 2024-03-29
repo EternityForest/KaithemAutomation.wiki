@@ -1,6 +1,20 @@
 # Intro
 These tutorials assume you've already installed Kaithem.
 
+## Theming
+[[/images/theming/banderole.webp|Theme Example]]
+[[/images/theming/fugit.webp|Theme Example]]
+[[/images/theming/simple_light.webp|Theme Example]]
+[[/images/theming/simple_dark.webp|Theme Example]]
+
+Kaithem uses [Barrel.css](https://eternityforest.github.io/barrel.css/),
+making it fairly easy to create new themes.  Several are included,
+including an implementation of the popular (Nord Theme)[https://www.nordtheme.com/]
+
+[[/images/theming/nord.webp|Theme Example]]
+
+
+
 ## The Chandler Scenes/Cues system
 [[/images/chandler/scenesoverview.webp|Events]]
 [[/images/chandler/commander.webp|Events]]
