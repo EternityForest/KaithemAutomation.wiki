@@ -34,12 +34,57 @@ Now sounds cues will start fading out 5 seconds before the actual end and there 
 You can also set fading on a per-sound basis. 0 generally means "Use scene default" with most of these settings.
 
 ### Setting up DMX universes
+[[/images/chandler/universe_setup.webp|Events]]
 
 Entec, Enttec open, and internal tag point control universes are supported. ArtNet is also supported but not currrently
 covered by automated or recent manual tests.
 
-On the DMX universe setup box, you first have to click "Update settings" for your changes to take effect!
+On the DMX universe setup box(Found on the settings page), you first have to click "Update settings" for your changes to take effect!
 
+### Setting up DMX fixtures
+
+While you can just set raw cue values, it is much easier to create "fixtures".  First you'll need to tell the system what types of fixtures you have. To do this, go to the fixture assignments tab and create a fixture, and set the types and names for its channels.
+
+[[/images/chandler/fixture_type.webp|Fixture Types]]
+
+You can also import from OP-Z formatted fixture data. Check out the [Open Fixture Library](https://open-fixture-library.org/) for premade fixture definitions.
+
+
+After this, you'll need to set up your fixture assignments. A fixture assignment just says "There is a fixture of this type, at this start address, on this universe".
+
+[[/images/chandler/fixture_assignments.webp|Fixture Assignments]]
+
+
+### Add Lighting to Cues
+
+[[/images/chandler/channels_view.webp|Channels View]]
+
+Click your cue name and select the channels tab.
+
+Here you can add raw DMX channels or lighting fixtures the the cues.
+The lighting values will fade in when entering the cue.
+
+[[/images/chandler/cue_dmx.webp|DMX]]
+
+If a cue is set to "track", then it will maintain any existing values from previous cues until they specifically overridden, or you go to a cue without backtracking.
+
+
+The alpha slider will act as a "master dimmer" if there are no other scenes, because the "background" is all zeros/black.
+
+Fixtures may also have fixed value channels that will always be a certain value regardless of scenes.
+
+If "backtrack" is enabled for the scene, then when you jump to a cue out of order, all lighting values from the intervening cues you skipped will be applied as if you visited each in order.
+
+
+### Layering
+[[/images/chandler/blend_args.webp|Blend Mode Settings]]
+
+Scenes act like "layers", which blend like Photoshop/GIMP layers. 
+If you have a 50% alpha scene, the lighting values will be halfway between
+the scene's values and whatever is below it.
+
+Just like image editing software, there are alternate blending modes including HTP(Highest Takes Priority), and flicker, which gives a realisting
+candle/fire flicker effect.
 
 ### No-Code visual programming
 Proper tutorial coming soon, for now see:
