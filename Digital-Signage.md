@@ -19,3 +19,11 @@ These variables can be used in both the cue text itself and the layout.
 You can also define new variables. In your cue logic, you can use setSlideshowVariable commands to send these variables to any scene.
 
 Custom ones must start with "var" and they cannot be read.  For simplicity, slideshow variables only go from logic to screen.
+
+## Telemetry
+
+From the Chandler Editor page,  you can see all currently connected web media displays. You can assign them a friendly name to help keep track of them. You can command them to play a test sound to identify and test them, and remotely refresh them.
+
+If media playback is blocked and needs manual interaction you will see an error. Usually this just means someone didn't enable autoplay in the settings and someone needs to turn it on or click the page.
+
+If they are running Chrome, you will also be able to see the battery and charge status.
