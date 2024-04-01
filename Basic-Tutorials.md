@@ -167,3 +167,22 @@ and enter the object classes you want to detect in the Object Record section.  O
 [[/images/beholder/beholder.webp|Beholder NVR View]]
 
 For a nicer interface to view your recordings, go to the modules interface. Select the module library and load the built-in NVR module Beholder.  A tab will appear in the top nav bar.
+
+
+### Change the root page
+
+[[/images/misc/alt_homepage.webp|Alternate Homepage]]
+
+You can set the main page to redirect to any URL.  You can always access the normal
+page at /index.  Go to tools>global settings to find this option.
+
+
+### Get notifications on your phone
+
+[[/images/misc/apprise.webp|Alternate Homepage]]
+
+Kaithem can send notifications to any target supported by [Apprise](https://github.com/caronc/apprise). Go to tools>global settings to find this option.
+
+Check out [ntfy.sh](https://ntfy.sh/) for a very flexible and easy to use notifications platform, no registration needed!
+
+You can also set the target to "dbus://" to get notifications on the Linux desktop.
