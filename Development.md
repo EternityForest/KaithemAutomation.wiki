@@ -1,5 +1,10 @@
 # Dev Info
 
+## Pre-commit
+
+Kaithem has a basic [pre-commit](https://pre-commit.com/) file. For now it only does fairly trivial stuff like syntax checks,
+there are no plans to add anything that would be slow.
+
 ## VSCode Dev
 
 dev_run.py can be your entry point for debug. If you get weird errors, check your debug launch config and
