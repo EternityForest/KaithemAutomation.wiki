@@ -28,7 +28,7 @@ sudo make root-install-linux-tweaks
 sudo make root-install-kiosk
 
 make user-max-volume-at-boot
-make user-install-kaithem
+make user-start-kaithem-at-boot
 sudo reboot now
 ```
 
