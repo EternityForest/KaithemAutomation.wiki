@@ -66,14 +66,6 @@ Find that Web Media Display link, do Copy Link Address in the browser menu, and 
 Now when the kiosk browser goes to PIHOSTNAME.local:8002, it will see your slideshow.
 
 
-
-### No sound from the browser?
-
-Go to the kaithem GUI and select your output for the kiosk mixer channel.
-
-If there is no mixer channel, make one and set the input to Chromium.  Or wait a minute, mixer channels somethines don't load immediately at boot. Then save it as the default.
-
-
 ### Instant digital signage
 
 If you are trying to do digital signage, go to Settings > File Manager(Public webserver files) and upload a .mp4 file.
