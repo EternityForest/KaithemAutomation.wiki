@@ -32,14 +32,39 @@ make user-start-kaithem-at-boot
 sudo reboot now
 ```
 
-Now it will boot into a fullscreen kiosk browser pointed at Kaithem's home page.  Log in at
-PIHOSTNAME.local:8002 using your RasPi username and Password, kaithem will run as your default user(uid1000).
+Now it will boot into a fullscreen kiosk browser pointed at Kaithem's home page.   If you want it to show some other content instead
+pass KIOSK_HOME=URL to `sudo make root-install-kiosk`
 
-To change the page, you can pass KIOSK_HOME=url to make.
+Log in at PIHOSTNAME.local:8002/index using your RasPi username and Password.
 
-If you want to change that default page, go to the Kaithem Settings and set the homepage to redirect to your URL of choice(Use PIHOSTNAME.local:8002 /index to get back to the real homepage).
+To update, do git pull --rebase in the folder you orginally cloned, then run `make user-install-kaithem`.
 
-To update, do a `make update` in /opt/KaithemAutomation,  then rerun `make user-install-kaithem`.
+### Let's Add some Content!
+
+Visit the Editor in the top menu. See [Chandler Editor Docs](https://github.com/EternityForest/KaithemAutomation/wiki/Basic-Tutorials) for more info.
+
+Enter your media folders on Chandler's settings page.  Head back to the main editor, create a Scene, then click the scene's name.
+
+Open the "Cue Sound/Media" section and use the file browser to find your images and videos.  Click new(slide) to make a new cue with the selected file set to the slide.
+
+In the cue list up top, hit jump to cue, and in a new tab visit the Web Media Display for that Scene(The link is in the Cue Media section).
+
+Whatever the current cue's slide is, will be shown on the web media display.  
+
+Add more cues with slides, and the cue lengths(A length can also be something line @5pm if to have that cue end at 5pm every day, or even something like "@5pm on Tuesday") to build your slideshow. Set the last cue's "Next Cue" back to the first one, to make it loop!
+
+Remember to save your settings with the save button in the top bar, and also remember that when you reboot, scenes start in the default cue.
+
+
+### Play your slideshow in the Kiosk Browser
+
+If you want to change that default page, go to the Kaithem Global Settings, under the "tools" tab up top,
+and set the homepage to redirect to your URL of choice(Visit PIHOSTNAME.local:8002/index to get back to the real homepage).
+
+Find that Web Media Display link, do Copy Link Address in the browser menu, and paste as the homepage redirect, then reboot.
+
+Now when the kiosk browser goes to PIHOSTNAME.local:8002, it will see your slideshow.
+
 
 
 ### No sound from the browser?
