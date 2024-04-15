@@ -109,39 +109,6 @@ candle/fire flicker effect.
 Proper tutorial coming soon, for now see:
 https://github.com/EternityForest/KaithemAutomation/wiki/The-Chandler-Visual-Programming-Model
 
-## Control Stuff with Python Code
-
-
-### Creating a Module
-
-Go to the modules page and create a new module.  On the module's page create an event.
-
-[[/images/modules/modules_bar.webp|Module Bar]]
-
-### Events
-
-[[/images/modules/event_code.webp|Events]]
-
-On the event page you get three boxes, setup, trigger, and action.  When the event loads, the setup code runs.  It is scoped like as if
-it were code directly in a module.
-
-The system will poll the trigger at a configurable rate.  When it becomes true, or repeatedly while true, the action runs.
-
-The action is a function body, you must use the global keyword to set things declared in the setup.
-
-All events and pages have access to a shared "module" object shared between everything in a module, and the "kaithem" API object
-documented [here](https://github.com/EternityForest/KaithemAutomation/blob/master/kaithem/src/docs/kaithemobj.md)
-
-## Create a web page
-
-[[/images/modules/page_editor.webp|Events]]
-
-Back on the same module UI, create a page.  You will see a page body, where you can place HTML, and also use [Jinja](https://jinja.palletsprojects.com/en/3.1.x/) templates to add dynamic content.
-
-There is also a box for setup code that runs once when the page is set up, and handler code which runs every load.
-In these you can provide variables to be accessed by the page template syntax.
-
-You can select which permissions if any should be required to access the page.
 
 ## Use as a Network Video Recorder
 
