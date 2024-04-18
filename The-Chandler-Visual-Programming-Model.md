@@ -90,4 +90,36 @@ Scenes may have tag points set as displays or inputs.  These are shown in the sc
 
 Scenes may have action buttons that fire an event within that scene. They can even have a URL that displays in an iframe in the scene overview(Which can be hidden in "compact mode") allowing the scenes overview to effectively serve as a full dashboard.
 
+## =expression functions
 
+These functions are available in any =expression.
+
+### unixtime()
+Return a float unix timestamp.
+
+### random()
+Random value from 0 to 1
+
+## randint(a,b)
+Random integer from a to b inclusive
+
+### max, min, log, log10, sin, cos, sqrt
+Common math functions
+
+### is_dark(), is_light(), is_day(), is_night()
+
+Requires location set on server. Returns boolean depending on
+civil twilight or dawn/dusk.
+
+### tv(tag_name)
+Return the value of a numeric tagpoint
+
+### stv(tag_name)
+Return the value of a string tagpoint
+
+
+### cfg(key)
+
+(v0.80.0+ only)
+
+Returns a config value. Values may be set in any module or in the config file.
