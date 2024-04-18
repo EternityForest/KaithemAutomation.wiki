@@ -10,6 +10,13 @@ there are no plans to add anything that would be slow.
 dev_run.py can be your entry point for debug. If you get weird errors, check your debug launch config and
 make sure it's not overriding the interpreter, because then you would be running outside the virtualenv.
 
+## Architecture Notes
+
+* Lots of stuff still uses the old Mako templates. New stuff should use Jinja2
+* Ideally don't make any new custom pages at all.  Use the Dialogs generator API for simple stuff.
+* We are moving to be more plugin based.
+* Serving file resources to users is handled by the Pages plugin
+
 ## Debugging
 
 It shouldn't happen, but if things get real messed up, use SIGUSR1 to dump the state of all threads to /dev/shm/
