@@ -34,10 +34,24 @@ The duration can also be randomized, and the next cue can be random as well by s
 
 
 ### Lighting and sound
-Since it is still a full lighting control system, cues can have lighting control values attached(Lighting control interfaces are configured globally) and Photoshop-inspired blend modes between layered scenes.
 
-Every cue has an "alpha" value, which affects its opacity when blending and the volume of any sounds it might play.
+#### Values and Blending
 
+Since it is still a full lighting control system, cues can have lighting control values attached(Lighting control interfaces are configured globally).
+
+Every cue has an "alpha" value, which affects its opacity when blending(Blending works like a photo editor layer stack) and the volume of any sounds it might play.
+
+There are different "Blend Modes", and some can be dynamic, like applying flicker to all affected values.
+
+#### Tag Points
+
+In addition to adding lighting channel values to a scene, you can also add Tag Point values(in 0.80.0+). All the blend modes work the same,
+but instead of writing to a DMX adapter, it sets the values to the tag point.
+
+It will only set the values when something changes in Chandler, meaning you can still control the tag point elsewhere, too.  This
+allows for things like timers and manual switches to work together in the way you expect.
+
+#### Media
 
 Cues can have a sound associated, or even a video, image, or HTML slide(Every scene has a player URL that plays the active slide in a web browser, meaning they can be used for [digital signage](https://github.com/EternityForest/KaithemAutomation/wiki/Digital-Signage)).
 
