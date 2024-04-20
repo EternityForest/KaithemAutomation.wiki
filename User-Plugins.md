@@ -25,7 +25,7 @@ def handle_page(*path, **kw):
     return webapi.render_jinja_template(tp, path=path, kw=kw)
 
 
-webapi.add_simple_cherrypy_handler("plugin_test", permissions="", handler=handle_page)
+webapi.add_simple_cherrypy_handler("plugin_test", permission="", handler=handle_page)
 ```
 
 Now create a template file `~/kaithem/plugins/my_plugin/template.j2.html`
