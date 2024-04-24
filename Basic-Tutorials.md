@@ -23,7 +23,7 @@ Chandler began as a sound and lighting console but is now much more than that.  
 
 Go to the "Editor" tab in the nav bar. Find the settings link and make sure your media folder is included in the list.
 
-(Note: Starting in 0.80.0, the Chandler boards will become objects stored in scenes, and you'll need to go to the modules page, add a Chandler Project to a module)
+(Note: Starting in 0.80.0, the Chandler boards will become objects stored in scenes, and you'll need to go to the modules page, create a new module, and add a Chandler Project to a module).  The link to the editor will be in the modules page rather than the top bar as before.
 
 Now on the main Chandler Editor page, enter a name in the box and click "new scene".
 
