@@ -41,9 +41,14 @@ To update, do git pull --rebase in the folder you orginally cloned, then run `ma
 
 ### Let's Add some Content!
 
-Visit the Editor in the top menu. See [Chandler Editor Docs](https://github.com/EternityForest/KaithemAutomation/wiki/Basic-Tutorials) for more info.
+Visit the modules page and create a module. In v0.80.0+ almost everything lives in a module.
 
-Enter your media folders on Chandler's settings page.  Head back to the main editor, create a Scene, then click the scene's name.
+In that module, use the button in the resouces list to create a Chandler Board
+
+
+See [Chandler Editor Docs](https://github.com/EternityForest/KaithemAutomation/wiki/Basic-Tutorials) for more info.
+
+Enter your media folders on the Chandler Board's settings page.  Head back to the main editor(All the links will be found under the board you just made in the module), create a Scene, then click the scene's name.
 
 Open the "Cue Sound/Media" section and use the file browser to find your images and videos.  Click new(slide) to make a new cue with the selected file set to the slide.
 
