@@ -1,4 +1,4 @@
-Welcome to the KaithemAutomation wiki!
+Welcome to the KaithemAutomation wiki!  You may want to check out the [Overview](https://github.com/EternityForest/KaithemAutomation/wiki/Overview) first.
 
 ## Contents
 
