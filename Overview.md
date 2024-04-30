@@ -50,7 +50,7 @@ Devices expose their inputs and output as Tag Points in the global tag points li
 
 ### Pages
 
-Pages allow you to create your own web content, using plain HTML, with Jinja2 template syntax available for dynamic content.
+Page resources allow you to create your own web content, using plain HTML, with Jinja2 template syntax available for dynamic content.
 
 ### Chandler Project 
 
@@ -76,7 +76,7 @@ These resources represent a web based mixing board, that routes audio using Linu
 
 ### Loggers
 
-These let you log the value of a tag point over time.  You can log the min/max/average, or log every time it changes.
+This resource type lets you log the value of a tag point over time.  You can log the min/max/average, or log every time it changes.
 
 All logs get stored in a SQLite file, and can be downloaded as CSV or viewed on the web.
 
@@ -95,7 +95,7 @@ Config options can be read in Chandler cues automation logic.
 
 ### Python Events
 
-These let you poll for a condition written in pure python, and run a Python function when it becomes true.
+This resource type lets you poll for a condition written in pure python, and run a Python function when it becomes true.
 
 They let you control things that don't have any built-in support.
 
