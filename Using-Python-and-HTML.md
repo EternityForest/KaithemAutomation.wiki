@@ -1,5 +1,9 @@
 # Control Stuff with Python Code
 
+## API docs
+
+In user code, you have access to the stable APIs, by importing `kaithem.api.\<module\>`.  Documentation
+for these can be found [here](https://github.com/EternityForest/KaithemAutomation/tree/master/kaithem/src/docs/api), generated with handsdown.
 
 ## Creating a Module
 
