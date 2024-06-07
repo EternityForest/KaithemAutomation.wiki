@@ -1,5 +1,104 @@
 # Dev Info
 
+
+
+## Installation 🌲
+
+>The careful text-books measure\
+>  (Let all who build beware!)\
+> The load, the shock, the pressure\
+>  Material can bear.
+
+
+```bash
+git clone --depth 1 https://github.com/EternityForest/KaithemAutomation
+cd KaithemAutomation
+```
+
+Now you have the repo cloned, all the relevant commands are in the Makefile.
+This is an interpreted package, and we use Poetry and pipx,
+but we also use Make just to keep commands in one handy place.
+
+
+### Install system packages 🔠
+
+Many of these have to do with audio features, not all are needed. See Makefile for what is actually
+installed. This also installs virtualenv support.
+
+It installs the full suite of GStreamer plugins, and OpenCV
+for NVR object detection, so it's a bit heavy.
+
+```bash
+make root-install-system-dependencies
+```
+
+### Get pipx and Poetry 🌻
+
+Skip this if you already have them!
+
+```bash
+# pipx is a wonderful tool that installs
+# Applications in virtual environments
+# and makes them available on the command line.
+
+sudo apt install pipx
+
+python3 -m pipx ensurepath
+
+# Poetry manages project
+# specific virtual environments
+pipx install poetry
+```
+
+After doing this, log out and log back into the py.
+The program doesn't appear in your usable packages until you do that, because Debian strangely enough doesn't have the directory
+on PATH by default
+
+### Install kaithem in the project folder virtualenv 🍱
+
+Now that you have the system dependencies, you should have pipx from your package manager.
+
+cd into the folder you cloned, probably with
+`cd ~/KaithemAutomation`
+
+```bash
+# This line tells Poetry to put
+# it's virtualenv right in the project folder
+# Where apps like VS Code will know how to work with it
+# If you intend to do any development.
+
+# If you already have a .venv in your folder, it
+# May be best to delete it and start over.
+poetry config --local virtualenvs.in-project true
+
+# This config setting is needed on many platforms,
+# the keyring is not used with Kaithem and on
+# some systems enabling it crashes everything.
+poetry config --local keyring.enabled false
+
+poetry install -v
+
+# Poetry will run it in the virtualenv
+poetry run python dev_run.py
+
+# Hit Ctrl-C to stop. may need to try a few times if there are mamy active threads, or just wait a few.
+
+# On some systems, to use audio mixing
+# You may need to run 'sudo make root-use-pipewire-jack'
+# And prefix everything that uses JACK with pw-jack
+
+# pw-jack poetry run python dev_run.py
+
+
+```
+
+Expect this to take a few minutes.  If it gets stuck at Preparing...
+it is probably not actually stuck and just needs a few.  It should only be 15mins max though, at least on a Pi4.
+
+Then visit http://YOUR_PI_ADDRESS:8002/index and log in with your normal Linux username and password.
+
+Most likely it will be http://raspberrypi.local:8002/index  if you
+kept the defaults when installing.
 ## Code Style
 
 Everything should be formatted with Ruff.
