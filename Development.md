@@ -2,13 +2,7 @@
 
 
 
-## Installation 🌲
-
->The careful text-books measure\
->  (Let all who build beware!)\
-> The load, the shock, the pressure\
->  Material can bear.
-
+## Installation 
 
 ```bash
 git clone --depth 1 https://github.com/EternityForest/KaithemAutomation
