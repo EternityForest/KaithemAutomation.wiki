@@ -1,6 +1,6 @@
 Chandler's Digital Signage feature allows you to create web-based slideshows, info displays, and the like.
 
-The way it works is that every scene has a special slideshow view, which can be loaded in a browser, allowing that browser to become a media display for the scene.
+The way it works is that every Group has a special slideshow view, which can be loaded in a browser, allowing that browser to become a media display for the group.
 
 Every cue can have a "slide", a audio, video, or image file to play in the slideshow view page.
 
@@ -48,17 +48,17 @@ In that module, use the button in the resouces list to create a Chandler Board
 
 See [Chandler Editor Docs](https://github.com/EternityForest/KaithemAutomation/wiki/Basic-Tutorials) for more info.
 
-Enter your media folders on the Chandler Board's settings page.  Head back to the main editor(All the links will be found under the board you just made in the module), create a Scene, then click the scene's name.
+Enter your media folders on the Chandler Board's settings page.  Head back to the main editor(All the links will be found under the board you just made in the module), create a Group, then click the group's name.
 
 Open the "Cue Sound/Media" section and use the file browser to find your images and videos.  Click new(slide) to make a new cue with the selected file set to the slide.
 
-In the cue list up top, hit jump to cue, and in a new tab visit the Web Media Display for that Scene(The link is in the Cue Media section).
+In the cue list up top, hit jump to cue, and in a new tab visit the Web Media Display for that group(The link is in the Cue Media section).
 
 Whatever the current cue's slide is, will be shown on the web media display.  
 
 Add more cues with slides, and the cue lengths(A length can also be something line @5pm if to have that cue end at 5pm every day, or even something like "@5pm on Tuesday") to build your slideshow. Set the last cue's "Next Cue" back to the first one, to make it loop!
 
-Remember to save your settings with the save button in the top bar, and also remember that when you reboot, scenes start in the default cue.
+Remember to save your settings with the save button in the top bar, and also remember that when you reboot, groups start in the default cue.
 
 
 ### Play your slideshow in the Kiosk Browser
@@ -95,7 +95,7 @@ You also have access to special variables. {{clock}} shows the server's time, {{
 
 These variables can be used in both the cue text itself and the layout.
 
-You can also define new variables. In your cue logic, you can use setSlideshowVariable commands to send these variables to any scene.
+You can also define new variables. In your cue logic, you can use setSlideshowVariable commands to send these variables to any group.
 
 Custom ones must start with "var" and they cannot be read.  For simplicity, slideshow variables only go from logic to screen.
 
