@@ -16,7 +16,7 @@ Even things as basic as reusable functions don't exist.  An explicit goal is tha
 ## Groups and Cues
 
 ### Groups Overview
-[[/images/chandler/groupsoverview.webp|groups overview]]
+[[/images/chandler/scenesoverview.webp|groups overview]]
 ### Cue Table
 [[/images/chandler/cuetable.webp|Cue Table]]
 
