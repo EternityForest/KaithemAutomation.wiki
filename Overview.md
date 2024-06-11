@@ -56,13 +56,11 @@ Page resources allow you to create your own web content, using plain HTML, with 
 
 A Chandler Project is probably Kaithem's most powerful feature.  These allow you to control lights, play sounds, respond to events, send media to web kiosks, and more.
 
-#### Scenes
+#### Groups
 
-Every Chandler project contains a set of "Scenes".  
+Every Chandler project contains a set of "Groups".  
 
-A Scene is a bit different from a Scene other platforms, rather than being a fixed configuration, it will usually represent a specific area where lights, sounds, and props are being controlled.
-
-Each Scene has one or more Cues, with one cue being active at any one time.  
+Each Groups has one or more Cues, with one cue being active at any one time.  
 
 Cues are like songs in a playlist or steps in a recipe, and can have a variety of different actions attached to them, which trigger when the cue becomes active
 
