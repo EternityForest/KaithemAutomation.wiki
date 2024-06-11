@@ -1,5 +1,5 @@
 # Intro
-These tutorials assume you've already installed Kaithem.
+These tutorials assume you've already installed Kaithem. Note that in versions before 0.85, Groups were known as Scenes.
 
 ## Theming
 [[/images/theming/banderole.webp|Theme Example]]
@@ -15,26 +15,26 @@ including an implementation of the popular [Nord Theme](https://www.nordtheme.co
 
 
 
-## The Chandler Scenes/Cues system
-[[/images/chandler/scenesoverview.webp|Events]]
+## The Chandler Groups/Cues system
+[[/images/chandler/groupsoverview.webp|Events]]
 [[/images/chandler/commander.webp|Events]]
 
 Chandler began as a sound and lighting console but is now much more than that.  Here we will use it to play some music.
 
 Go to the "Editor" tab in the nav bar. Find the settings link and make sure your media folder is included in the list.
 
-(Note: Starting in 0.80.0, the Chandler boards will become objects stored in scenes, and you'll need to go to the modules page, create a new module, and add a Chandler Project to a module).  The link to the editor will be in the modules page rather than the top bar as before.
+(Note: Starting in 0.80.0, the Chandler boards will become objects stored in groups, and you'll need to go to the modules page, create a new module, and add a Chandler Project to a module).  The link to the editor will be in the modules page rather than the top bar as before.
 
-Now on the main Chandler Editor page, enter a name in the box and click "new scene".
+Now on the main Chandler Editor page, enter a name in the box and click "new group".
 
-A "scene" is a container that may have any number of "cues". If you're used to very simple standalone lighting systems, each scene is like it's own separate virtual device.
+A "group" is a container that may have any number of "cues". If you're used to very simple standalone lighting systems, each group is like it's own separate virtual device.
 
-Now click the scene's title. In the scene editor you'll see a list of cues. Open the "Cue Sound/Media" section and use the media browser
+Now click the group's title. In the group editor you'll see a list of cues. Open the "Cue Sound/Media" section and use the media browser
 to find your files.  Click "New" in the file's action to create a new cue that plays this sound.  
 
 You can also click "Set" to add the sound to a manually created cue, or "New(Slide)" to create a cue which plays the file as a slide on a web player rather than through directly connected speakers.
 
-Now, visit the Chandler tab in the top bar.  Click your new scene, and you'll see a list of cues in that scene.  Click your new cue,
+Now, visit the Chandler tab in the top bar.  Click your new group, and you'll see a list of cues in that group.  Click your new cue,
 and it will start playing.
 
 Cues have a length, and if the length is not zero, they automatically go to the next cue after that many seconds.
@@ -45,12 +45,12 @@ They length isn't set to zero, because if the length were zero it would mean the
 
 
 ### Crossfade between sounds
-[[/images/chandler/scene_settings.webp|Events]]
+[[/images/chandler/group_settings.webp|Events]]
 
-Add another sound cue just as you did before.  In the global Scene Settings tab, you'll find a crossfade option. Set it to 5 seconds.  
+Add another sound cue just as you did before.  In the global Group Settings tab, you'll find a crossfade option. Set it to 5 seconds.  
 Now sounds cues will start fading out 5 seconds before the actual end and there will be a smooth crossfade!
 
-You can also set fading on a per-sound basis. 0 generally means "Use scene default" with most of these settings.
+You can also set fading on a per-sound basis. 0 generally means "Use group default" with most of these settings.
 
 ### Setting up DMX universes
 [[/images/chandler/universe_setup.webp|Events]]
@@ -88,19 +88,19 @@ The lighting values will fade in when entering the cue.
 If a cue is set to "track", then it will maintain any existing values from previous cues until they specifically overridden, or you go to a cue without backtracking.
 
 
-The alpha slider will act as a "master dimmer" if there are no other scenes, because the "background" is all zeros/black.
+The alpha slider will act as a "master dimmer" if there are no other groups, because the "background" is all zeros/black.
 
-Fixtures may also have fixed value channels that will always be a certain value regardless of scenes.
+Fixtures may also have fixed value channels that will always be a certain value regardless of groups.
 
-If "backtrack" is enabled for the scene, then when you jump to a cue out of order, all lighting values from the intervening cues you skipped will be applied as if you visited each in order.
+If "backtrack" is enabled for the group, then when you jump to a cue out of order, all lighting values from the intervening cues you skipped will be applied as if you visited each in order.
 
 
 ### Layering
 [[/images/chandler/blend_args.webp|Blend Mode Settings]]
 
-Scenes act like "layers", which blend like Photoshop/GIMP layers. 
-If you have a 50% alpha scene, the lighting values will be halfway between
-the scene's values and whatever is below it.
+Groups act like "layers", which blend like Photoshop/GIMP layers. 
+If you have a 50% alpha group, the lighting values will be halfway between
+the group's values and whatever is below it.
 
 Just like image editing software, there are alternate blending modes including HTP(Highest Takes Priority), and flicker, which gives a realisting
 candle/fire flicker effect.
