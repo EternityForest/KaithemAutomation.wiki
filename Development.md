@@ -93,6 +93,19 @@ Then visit http://YOUR_PI_ADDRESS:8002/index and log in with your normal Linux u
 
 Most likely it will be http://raspberrypi.local:8002/index  if you
 kept the defaults when installing.
+
+## Testing
+
+VS Code's Pytest explorer should work. Or just press the debug button on test_run.py.
+
+In addition we also test the web UI with Playwright, which you install with npm.
+
+Run testing_server.py, which creates a clean environment in /dev/shm and runs a fresh server, that has an admin:test-admin-password user set up.
+
+From there you can run the tests in the playwright directory.
+
+Starting soon, having mosquitto installed will be required to run the tests, and it will spin up a temporary mqtt server.
+
 ## Code Style
 
 Everything should be formatted with Ruff.
