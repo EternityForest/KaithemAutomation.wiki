@@ -106,6 +106,16 @@ From there you can run the tests in the playwright directory.
 
 Starting soon, having mosquitto installed will be required to run the tests, and it will spin up a temporary mqtt server.
 
+
+## Building for release
+
+The [freeze-wheel](https://github.com/cloud-custodian/poetry-plugin-freeze) plugin is used to pin dependencies in the final release version.
+
+Handsdown is used to generate the API docs.
+
+Use `make dev-build`  to build everything.
+
+
 ## Code Style
 
 Everything should be formatted with Ruff.
