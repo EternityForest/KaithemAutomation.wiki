@@ -1,0 +1,1 @@
+Welcome to the KaithemAutomation wiki!  You may want to check out the [Overview](./02 - Overview) first.

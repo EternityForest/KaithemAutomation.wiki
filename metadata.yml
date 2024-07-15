@@ -1,0 +1,21 @@
+---
+title: "KaithemAutomation"
+title-prefix: "User Manual"
+subtitle: "User Manual"
+author: [Daniel Dunn]
+date: "2024-07-14"
+subject: "Markdown"
+keywords: [Markdown, Example]
+lang: "en"
+titlepage: true
+titlepage-text-color: "005e85"
+titlepage-rule-color: "005e85"
+titlepage-rule-height: 2
+
+papersize: a5
+geometry: a5paper,margin=2cm
+
+logo: images/logo.png
+logo-width: 200
+toc-own-page: true
+...

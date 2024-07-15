@@ -93,5 +93,4 @@ candle/fire flicker effect.
 ### No-Code visual programming
 [[/images/chandler/cuelogic.webp|Events]]
 
-Proper tutorial coming soon, for now see:
-https://github.com/EternityForest/KaithemAutomation/wiki/The-Chandler-Visual-Programming-Model
+Proper tutorial coming soon, for now see the [programming model](03.1%20-%20The-Chandler-Visual-Programming-Model.md)

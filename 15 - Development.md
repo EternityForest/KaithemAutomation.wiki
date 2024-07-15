@@ -229,3 +229,10 @@ poetry env list  # shows the name of the current environment
 poetry env remove <current environment>
 poetry install  # will create a new environment using your updated configuration
 ```
+
+
+## The PDF User Manual
+
+The PDF for this manual is built using [md-manual-template](https://github.com/LibreSolar/md-manual-template)
+
+It is A5 by default as I think A4/Letter is a large unwieldy size that is less relevant for many modern uses.
