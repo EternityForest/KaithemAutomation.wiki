@@ -203,3 +203,29 @@ This is especially important for features like the Chandler slideshow view, wher
 * This is not webscale. This runs on Raspberry Pis on a LAN.
 * It doesn't need to handle a million requests a minute. If the function is slow,  try to give it a cache and move on.
 * This is not a minimalist project, but random utilities that don't really benefit at all from integration, really shouldn't be integrated.
+
+
+## Why are alarms configured in tag points separate from device
+
+Alarms are considered partly local, install specific config, whereas device config may be included in a module shared across sites.
+
+
+
+## Poetry in VS Code
+
+
+This post has some advice.  
+https://stackoverflow.com/questions/59882884/vscode-doesnt-show-poetry-virtualenvs-in-select-interpreter-option
+
+```
+You just need to type in your shell:
+
+poetry config virtualenvs.in-project true
+The virtualenv will be created inside the project path and vscode will recognize.
+
+If you already have created your project, you need to re-create the virtualenv to make it appear in the correct place:
+
+poetry env list  # shows the name of the current environment
+poetry env remove <current environment>
+poetry install  # will create a new environment using your updated configuration
+```
