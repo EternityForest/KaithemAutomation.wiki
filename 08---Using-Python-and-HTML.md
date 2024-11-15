@@ -79,3 +79,16 @@ t.attach2(f)
 
 t.render("js_var_name")
 ```
+
+## Upcoming API
+Starting in v0.86.2, there will be a breaking change to modernize the API.  Rather than render()ing an APIwidget to an embeddable
+script, you must create an instance of the APIWidget class using the widgets ID(found as widget.uuid)
+
+```html
+<script type="module">
+   import { kaithemapi, APIWidget} from "/static/js/widget.mjs"
+    let api = new APIWidget("widget_id")
+    api.upd = (val) => alert(val)
+    api.send("MyValue")
+</script>
+```
