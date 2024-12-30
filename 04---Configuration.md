@@ -26,8 +26,18 @@ page at /index.  Go to tools>global settings to find this option.
 
 [[/images/misc/apprise.webp|Alternate Homepage]]
 
-Kaithem can send notifications to any target supported by [Apprise](https://github.com/caronc/apprise). Go to tools>global settings to find this option.
+Kaithem can send notifications to any target supported by [Apprise](https://github.com/caronc/apprise). 
+
+In version 0.86.0 and before: Go to tools>global settings to find this option.
 
 Check out [ntfy.sh](https://ntfy.sh/) for a very flexible and easy to use notifications platform, no registration needed!
 
 You can also set the target to "dbus://" to get notifications on the Linux desktop.
+
+#### 0.89.0
+![Configuring apprise in 0.89.0](https://github.com/user-attachments/assets/a932e7d3-9fa6-42da-9372-2039991a9bf7)
+
+We want to move away from global config options.  The new way to do this  in the upcoming version
+is to create a module, then create a "Config" resource, with a key `core/apprise_target`.
+
+Set the value to dbus:// for local desktop notifications, or ntfy://your-secret-channel to use ntfy.sh.
