@@ -54,8 +54,10 @@ to be printed in the browser console.
 {% block body %}
 {{t.render("api")}}
 
-<script>
-    api.upd = (val) => console.log(val)
+<script type="module">
+   import { kaithemapi, APIWidget} from "/static/js/widget.mjs"
+    let api = new APIWidget("widget_id")
+    api.upd = (val) => alert(val)
     api.send("MyValue")
 </script>
 
@@ -64,11 +66,18 @@ to be printed in the browser console.
 
 And this code in the setup box:
 
-```html
-<script type="module">
-   import { kaithemapi, APIWidget} from "/static/js/widget.mjs"
-    let api = new APIWidget("widget_id")
-    api.upd = (val) => alert(val)
-    api.send("MyValue")
-</script>
+```python
+from kaithem.api.widgets import APIWidget
+
+t = APIWidget(echo=False, id="YourWidgetID")
+
+def f(user: str, value, connection_id: str):
+    t.send_to(f"Echoing {value} from {user} on {connection_id}", connection_id)
+
+t.attach2(f)
+
+# This returns an HTML string to embed in a page
+# which also includes /static/js/widget.js
+
+t.render("js_var_name")
 ```
