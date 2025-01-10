@@ -64,26 +64,6 @@ to be printed in the browser console.
 
 And this code in the setup box:
 
-```python
-from kaithem.api.widgets import APIWidget
-
-t = APIWidget(echo=False, id="YourWidgetID")
-
-def f(user: str, value, connection_id: str):
-    t.send_to(f"Echoing {value} from {user} on {connection_id}", connection_id)
-
-t.attach2(f)
-
-# This returns an HTML string to embed in a page
-# which also includes /static/js/widget.js
-
-t.render("js_var_name")
-```
-
-## Upcoming API
-Starting in v0.86.2, there will be a breaking change to modernize the API.  Rather than render()ing an APIwidget to an embeddable
-script, you must create an instance of the APIWidget class using the widgets ID(found as widget.uuid)
-
 ```html
 <script type="module">
    import { kaithemapi, APIWidget} from "/static/js/widget.mjs"
