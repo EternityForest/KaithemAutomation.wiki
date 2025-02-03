@@ -94,6 +94,12 @@ Then visit http://YOUR_PI_ADDRESS:8002/index and log in with your normal Linux u
 Most likely it will be http://raspberrypi.local:8002/index  if you
 kept the defaults when installing.
 
+## Poetry debugging
+
+Poetry should not require root.  If it thinks it does, it's a bug and you probably need
+`export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring`
+
+
 ## Testing
 
 VS Code's Pytest explorer should work. Or just press the debug button on test_run.py.
