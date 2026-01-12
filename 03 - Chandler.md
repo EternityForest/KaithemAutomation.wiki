@@ -10,17 +10,23 @@ Go to the "Editor" tab in the nav bar. Find the settings link and make sure your
 
 (Note: Starting in 0.80.0, the Chandler boards will become objects stored in groups, and you'll need to go to the modules page, create a new module, and add a Chandler Project to a module).  The link to the editor will be in the modules page rather than the top bar as before.
 
+### Groups
+
 Now on the main Chandler Editor page, enter a name in the box and click "new group".
 
 A "group" is a container that may have any number of "cues". If you're used to very simple standalone lighting systems, each group is like it's own separate virtual device.
+
+
+### Create a cue
+
+Fill in a name in the groups dialog, and select "Add Cue" or "Clone Cue" to create a new cue or clone the current cue.
+
+### Make a cue from a media file
 
 Now click the group's title. In the group editor you'll see a list of cues. Open the "Cue Sound/Media" section and use the media browser
 to find your files.  Click "New" in the file's action to create a new cue that plays this sound.  
 
 You can also click "Set" to add the sound to a manually created cue, or "New(Slide)" to create a cue which plays the file as a slide on a web player rather than through directly connected speakers.
-
-Now, visit the Chandler tab in the top bar.  Click your new group, and you'll see a list of cues in that group.  Click your new cue,
-and it will start playing.
 
 Cues have a length, and if the length is not zero, they automatically go to the next cue after that many seconds.
 
@@ -29,7 +35,22 @@ Cues automatically created from a sound are set to "Relative Length", which mean
 They length isn't set to zero, because if the length were zero it would mean the cue should not automatically end.
 
 
+
+## Simplified Commander View
+
+Now, visit the Commander page(Accessible from the module that contains the board).
+
+Click your new group, and you'll see a list of cues in that group.  Click your new cue,
+and it will start playing.
+
+In the simplified view you cannot create or edit cues, only jump between them, set the alpha, add time, and use any event buttons or inputs that groups may have.
+
+It is somewhat similar to a "run" as opposed to edit mode, but Chandler does not
+have separate modes, just views.
+
+
 ### Crossfade between sounds
+
 [[/images/chandler/group_settings.webp|Events]]
 
 Add another sound cue just as you did before.  In the global Group Settings tab, you'll find a crossfade option. Set it to 5 seconds.  
@@ -38,6 +59,7 @@ Now sounds cues will start fading out 5 seconds before the actual end and there 
 You can also set fading on a per-sound basis. 0 generally means "Use group default" with most of these settings.
 
 ### Setting up DMX universes
+
 [[/images/chandler/universe_setup.webp|Events]]
 
 Entec, Enttec open, and internal tag point control universes are supported. ArtNet is also supported but not currrently
@@ -78,6 +100,16 @@ The alpha slider will act as a "master dimmer" if there are no other groups, bec
 Fixtures may also have fixed value channels that will always be a certain value regardless of groups.
 
 If "backtrack" is enabled for the group, then when you jump to a cue out of order, all lighting values from the intervening cues you skipped will be applied as if you visited each in order.
+
+### Presets
+
+A preset is a set of lighting values that can be quickly applied to a fixture.
+Presets can affect some or all of a fixture's channels.
+
+Fixtures named "name@fixture" or "name@type" are specific to a fixture or fixture type.
+
+In any cue, every fixture will have a save and presets option.  Presets can
+be edited from the top bar "Presets" dialog.
 
 
 ### Layering
