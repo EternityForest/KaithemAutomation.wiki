@@ -3,9 +3,7 @@
 
 ## Tag Points
 
-A tag point is an object that holds a bit of data. It usually represents something like the color of a smart bulb, or the status of a vibration sensor.
-
-They are like the cells in a spreadsheet, the main places where most of the live data lives.
+A tag point is an object that holds a bit of data. It usually represents something like the color of a smart bulb, or the status of a vibration sensor. They are one of the main concepts used almost everywhere in the system, like cells in a spreadsheet.
 
 Tag points have file-like names, such as "devices/vibrationSensor1.vibrationDetected"
 
@@ -17,13 +15,11 @@ Most things are done with number and text based tags, you likely won't encounter
 
 ## Modules
 
-A module is a bundle of various kinds of objects, known as "resources".   
-
-They are distinct from Python modules, while they can contain Python code, they can also contain many other things.
+A module is a bundle of various kinds of objects, known as "resources", along with arbitrary regular files. 
 
 There are many resource types, such as web pages, bits of Python code, or configuration for devices like cameras and GPIO pins.
 
-Modules work somewhere like folders, they can be imported and exported as ZIP files, and they can have subfolders.
+Modules work somewhere like folders, they can be imported and exported as ZIP files, and they can have subfolders. Nearly all user created configuration lives in a module.
 
 ## Resources 
 
@@ -32,7 +28,7 @@ A resource is any object that lives in a module. Most resources are stored on-di
 Some of the currently available resource types are:
 
 
-### Tags
+### Tag Resources
 
 Most of the time, you don't need to manually create a tag point, they are created by device plugins. However, it is possible to create a tag point as a resource.
 
@@ -50,11 +46,17 @@ Devices expose their inputs and output as Tag Points in the global tag points li
 
 ### Pages
 
-Page resources allow you to create your own web content, using plain HTML, with Jinja2 template syntax available for dynamic content.
+Page resources allow you to create your own web content, using plain HTML, with Jinja2 template syntax available for dynamic content. In the early days, this was a major feature, but now there are other ways, like the dashboard creator, of doing similar things.
+
+### Projection Mappers
+
+These take any number of web pages(Including the slideshow display URLs from Chandler groups), and let you arrange them with four point corner perspective to project onto flat surfaces, or just compose a signage display on a regular screen.
+
+You can assign a tag point to each source to control the visibility and transparency, and there are other display objects available like digital clocks and text from a text tag.
 
 ### Chandler Project 
 
-A Chandler Project is probably Kaithem's most powerful feature.  These allow you to control lights, play sounds, respond to events, send media to web kiosks, and more.
+A Chandler Project is probably Kaithem's most powerful feature.  These allow you to control lights, play sounds, respond to events, make server-controlled slideshows that play on any web-capable device, and more.
 
 #### Groups
 
@@ -95,7 +97,7 @@ Config options can be read in Chandler cues automation logic.
 
 This resource type lets you poll for a condition written in pure python, and run a Python function when it becomes true.
 
-They let you control things that don't have any built-in support.
+They let you control things that don't have any built-in support or create more complex logic, but they are generally not needed.
 
 
 ## Plugins 
